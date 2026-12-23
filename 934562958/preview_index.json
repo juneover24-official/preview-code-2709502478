@@ -1,7 +1,7 @@
 {
   "qq_number": "2709502478",
   "group_number": "934562958",
-  "updated_at": "2026-11-11T03:44:01+00:00",
+  "updated_at": "2026-12-23T13:33:19+00:00",
   "skins": [
     {
       "name": "雨滴 啵啵",
@@ -347,6 +347,13 @@
       "thumb": "库洛米②.bdi_py_26_light_thumb.png",
       "full": "库洛米②.bdi_py_26_light_thumb.png",
       "file_id": "0d73e8f75c6b41ebdb40663d01a29c03"
+    },
+    {
+      "name": "库洛米①",
+      "file": "库洛米①.bdi",
+      "thumb": "库洛米①.bdi_py_26_light_thumb.png",
+      "full": "库洛米①.bdi_py_26_light_thumb.png",
+      "file_id": "5e6f41cc28beae7d4bcebbd99e84e4c9"
     }
   ]
 }
